@@ -1,0 +1,9 @@
+*.db
+uploads/
+ml/*.pkl
+ml/*.keras
+ml/*.json
+__pycache__/
+*.pyc
+.venv/
+venv/
